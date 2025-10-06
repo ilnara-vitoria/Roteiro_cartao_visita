@@ -45,7 +45,7 @@ class DetalhesActivity : AppCompatActivity() {
 
         // Intent Implícita - Partilhar
         btnPartilhar.setOnClickListener {
-            val compartilharTexto = "Contato de $nome\n📞 (38) 99999-9999\n✉️ ilnara.oliveira@estudante.iftm.edu.br"
+            val compartilharTexto = "Contato de $nome\n📞 085996562366\n✉️ ilnara.oliveira@estudante.iftm.edu.br"
             val intent = Intent(Intent.ACTION_SEND)
             intent.type = "text/plain"
             intent.putExtra(Intent.EXTRA_TEXT, compartilharTexto)
